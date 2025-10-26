@@ -1,0 +1,26 @@
+#test{
+   background-color: aqua;
+   box-sizing: content-box;
+   padding: 20px;
+   border: 1px solid red;
+
+   margin: 50px;
+   margin-top: ;
+   margin-bottom: ;
+   margin-left: ;
+   margin-right: ;
+
+   outline-style: dashed;
+   outline-width: ;
+   outline-color: gold;
+   outline: ;
+   box-shadow: -12px 2px 50px aqua;
+;
+}
+
+#kaf{
+   background-color: gold;
+   box-sizing: content-box;
+   text-align: center;
+   padding: 25px;
+}
